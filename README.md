@@ -1,4 +1,5 @@
 # Multi-AZ-Scalable-Infrastructure-Platform
+<img width="1428" height="1180" alt="image" src="https://github.com/user-attachments/assets/d96741d7-3f6f-4ede-b698-367ced70ad00" />
 
 ## 📐 Architecture Components Breakdown
 
